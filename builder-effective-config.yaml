@@ -1,0 +1,21 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.supplyai.livecalltranslator
+productName: Live Call Translator
+files:
+  - filter:
+      - main.js
+      - preload.js
+      - src/**/*
+      - package.json
+extraMetadata:
+  main: main.js
+win:
+  target: nsis
+extraResources:
+  - from: worker
+    to: worker
+    filter:
+      - '**/*'
+electronVersion: 35.7.5
